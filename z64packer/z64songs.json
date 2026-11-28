@@ -99093,7 +99093,7 @@
     "uuid": "a69d36c3-d64a-4a3f-9fb9-a5e4e174d97a",
     "creationDate": "2026-09-11T03:36:04.922Z",
     "game": "Sonic & Knuckles",
-    "song": "Death Egg Zone",
+    "song": "Death Egg Zone (Both Acts)",
     "type": "bgm",
     "categories": [
       "0",
@@ -99101,20 +99101,17 @@
       "3"
     ],
     "usesCustomBank": true,
-    "file": "Sonic & Knuckles/Death Egg Zone.mmrs",
-    "preview": "https://archive.org/download/japas-jams-previews-2026-08/Sonic & Knuckles/Death Egg Zone.mp3",
+    "file": "Sonic & Knuckles/Death Egg Zone (Both Acts).mmrs",
+    "preview": "Sonic & Knuckles/Death Egg Zone (Both Acts).mp3",
     "converters": [
       "Seba 20 90"
     ],
     "hash": "7d60755ce3c3225f13ba5ff1531ef99f",
-    "lufs": "-12.87",
-    "lastUpdateDate": "2026-09-13T04:03:21.887Z",
+    "lufs": "-13.20",
+    "lastUpdateDate": "2026-11-28T20:38:40.350Z",
     "composers": [
-      "Howard Drossin"
-    ],
-    "usesCustomSamples": false,
-    "usesFormmask": false,
-    "isCrossGame": false
+      "SEGA"
+    ]
   },
   {
     "uuid": "9b2d757a-9752-4c0b-9b21-5fe953caaf85",
