@@ -1,4 +1,4 @@
-﻿[
+[
   {
     "uuid": "8047b2be-5e50-4c31-bf2d-1adf09349e36",
     "creationDate": "2026-02-23T16:54:40.535Z",
@@ -104645,6 +104645,27 @@
     "usesFormmask": false,
     "isCrossGame": false,
     "hash": "9882f0bf095ac501d0fadd2c2048f768"
+  },
+  {
+    "uuid": "ecf32609-87de-4786-a12d-69c8735aecd9",
+    "creationDate": "2026-11-28T20:21:01.116Z",
+    "game": "Sonic & Knuckles Collection",
+    "song": "Launch Base Zone Act 1",
+    "composers": [
+      "SEGA"
+    ],
+    "converters": [
+      "Seba 20 90"
+    ],
+    "lufs": "-17.59",
+    "file": "Sonic & Knuckles Collection/Launch Base Zone Act 1.mmrs",
+    "type": "bgm",
+    "categories": [
+      "0",
+      "1"
+    ],
+    "usesCustomBank": true,
+    "preview": "Sonic & Knuckles Collection/Launch Base Zone Act 1.mp3"
   },
   "__SENTINEL__: ONLY ADD ENTRIES ABOVE THIS LINE TO PREVENT MERGE CONFLICTS. Oh also, don't delete it please thank you <3"
 ]
