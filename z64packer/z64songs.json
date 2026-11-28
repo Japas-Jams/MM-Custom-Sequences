@@ -104667,5 +104667,26 @@
     "usesCustomBank": true,
     "preview": "Sonic & Knuckles Collection/Launch Base Zone Act 1.mp3"
   },
+  {
+    "uuid": "fce6f537-b9ed-4e01-8ca7-5900ae9e07c2",
+    "creationDate": "2026-11-28T20:23:44.062Z",
+    "game": "Sonic & Knuckles",
+    "song": "Mushroom Hill Zone Act 1",
+    "composers": [
+      "SEGA"
+    ],
+    "converters": [
+      "Seba 20 90"
+    ],
+    "lufs": "-18.54",
+    "file": "Sonic & Knuckles/Mushroom Hill Zone Act 1.mmrs",
+    "type": "bgm",
+    "categories": [
+      "0",
+      "1"
+    ],
+    "usesCustomBank": true,
+    "preview": "Sonic & Knuckles/Mushroom Hill Zone Act 1.mp3"
+  },
   "__SENTINEL__: ONLY ADD ENTRIES ABOVE THIS LINE TO PREVENT MERGE CONFLICTS. Oh also, don't delete it please thank you <3"
 ]
