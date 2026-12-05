@@ -1,4 +1,4 @@
-[
+﻿[
   {
     "uuid": "8047b2be-5e50-4c31-bf2d-1adf09349e36",
     "creationDate": "2026-02-23T16:54:40.535Z",
@@ -99106,12 +99106,15 @@
     "converters": [
       "Seba 20 90"
     ],
-    "hash": "7d60755ce3c3225f13ba5ff1531ef99f",
+    "hash": "b110bc037ea50cb576b703cc6107c3e7",
     "lufs": "-13.20",
     "lastUpdateDate": "2026-11-28T20:38:40.350Z",
     "composers": [
       "SEGA"
-    ]
+    ],
+    "usesCustomSamples": false,
+    "usesFormmask": false,
+    "isCrossGame": false
   },
   {
     "uuid": "9b2d757a-9752-4c0b-9b21-5fe953caaf85",
@@ -104662,7 +104665,11 @@
       "1"
     ],
     "usesCustomBank": true,
-    "preview": "Sonic & Knuckles Collection/Launch Base Zone Act 1.mp3"
+    "preview": "Sonic & Knuckles Collection/Launch Base Zone Act 1.mp3",
+    "usesCustomSamples": false,
+    "usesFormmask": false,
+    "isCrossGame": false,
+    "hash": "6f8873093f836250c3f59c27f72c0818"
   },
   {
     "uuid": "fce6f537-b9ed-4e01-8ca7-5900ae9e07c2",
@@ -104683,7 +104690,11 @@
       "1"
     ],
     "usesCustomBank": true,
-    "preview": "Sonic & Knuckles/Mushroom Hill Zone Act 1.mp3"
+    "preview": "Sonic & Knuckles/Mushroom Hill Zone Act 1.mp3",
+    "usesCustomSamples": false,
+    "usesFormmask": false,
+    "isCrossGame": false,
+    "hash": "a4a71a2e2c50b6a314f6b61cb7acf66e"
   },
   {
     "uuid": "4bae6408-d320-40c9-903b-69f34c1c07e2",
@@ -104704,7 +104715,11 @@
       "1"
     ],
     "usesCustomBank": true,
-    "preview": "Sonic & Knuckles/Mushroom Hill Zone Act 2.mp3"
+    "preview": "Sonic & Knuckles/Mushroom Hill Zone Act 2.mp3",
+    "usesCustomSamples": false,
+    "usesFormmask": false,
+    "isCrossGame": false,
+    "hash": "a62f04e7335b70f918f85a87a8da82f6"
   },
   {
     "uuid": "34f0fc3a-e62f-4688-85a1-9137b1949c17",
@@ -104725,7 +104740,30 @@
       "1"
     ],
     "usesCustomBank": true,
-    "preview": "Super Smash Bros. for Nintendo 3DS & Wii U/Tortimer Island Medley.mp3"
+    "preview": "Super Smash Bros. for Nintendo 3DS & Wii U/Tortimer Island Medley.mp3",
+    "usesCustomSamples": false,
+    "usesFormmask": false,
+    "isCrossGame": false,
+    "hash": "007a7c27bc7ceea5c860c3aed1baf6d6"
+  },
+  {
+    "uuid": "476e5551-268a-47c0-ac64-44935de942fb",
+    "creationDate": "2026-12-05T02:38:51.968Z",
+    "game": "Sonic & Knuckles",
+    "song": "Death Egg Zone",
+    "type": "bgm",
+    "categories": [
+      "0",
+      "2",
+      "3"
+    ],
+    "usesCustomBank": true,
+    "usesCustomSamples": false,
+    "usesFormmask": false,
+    "isCrossGame": false,
+    "file": "Sonic & Knuckles/Death Egg Zone.mmrs",
+    "preview": "",
+    "hash": "7d60755ce3c3225f13ba5ff1531ef99f"
   },
   "__SENTINEL__: ONLY ADD ENTRIES ABOVE THIS LINE TO PREVENT MERGE CONFLICTS. Oh also, don't delete it please thank you <3"
 ]
