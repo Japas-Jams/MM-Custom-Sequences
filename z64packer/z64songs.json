@@ -104787,5 +104787,28 @@
     "usesCustomBank": true,
     "preview": "The Nutcracker/Overture.mp3"
   },
+  {
+    "uuid": "7981e112-a50d-4e8b-9670-d66cd7c0c0de",
+    "creationDate": "2026-12-06T00:03:56.267Z",
+    "game": "The Nutcracker",
+    "song": "Overture (Cut-Ending)",
+    "composers": [
+      "Pyotr Ilyich Tchaikovsky"
+    ],
+    "converters": [
+      "Ainurmusician64"
+    ],
+    "notes": "Cuts the ending short before looping to the beginning",
+    "lufs": "-24.84",
+    "file": "The Nutcracker/Overture (Cut-Ending).mmrs",
+    "type": "bgm",
+    "categories": [
+      "0",
+      "1",
+      "2"
+    ],
+    "usesCustomBank": true,
+    "preview": "The Nutcracker/Overture (Cut-Ending).mp3"
+  },
   "__SENTINEL__: ONLY ADD ENTRIES ABOVE THIS LINE TO PREVENT MERGE CONFLICTS. Oh also, don't delete it please thank you <3"
 ]
