@@ -1,4 +1,4 @@
-﻿[
+[
   {
     "uuid": "8047b2be-5e50-4c31-bf2d-1adf09349e36",
     "creationDate": "2026-02-23T16:54:40.535Z",
@@ -104764,6 +104764,53 @@
     "file": "Sonic & Knuckles/Death Egg Zone.mmrs",
     "preview": "",
     "hash": "7d60755ce3c3225f13ba5ff1531ef99f"
+  },
+  {
+    "uuid": "dfb895ca-00ce-4a79-847f-2c8c9e0cab34",
+    "creationDate": "2026-12-06T00:00:32.520Z",
+    "game": "Pyotr Ilyich Tchaikovsky",
+    "song": "The Nutcracker, Overture",
+    "composers": [
+      "Pyotr Ilyich Tchaikovsky"
+    ],
+    "converters": [
+      "Ainurmusician64"
+    ],
+    "lufs": "-24.61",
+    "file": "Pyotr Ilyich Tchaikovsky/The Nutcracker, Overture.mmrs",
+    "type": "bgm",
+    "categories": [
+      "0",
+      "1",
+      "2"
+    ],
+    "usesCustomBank": true,
+    "preview": "Pyotr Ilyich Tchaikovsky/The Nutcracker, Overture.mp3",
+    "lastUpdateDate": "2026-12-07T03:33:33.576Z"
+  },
+  {
+    "uuid": "7981e112-a50d-4e8b-9670-d66cd7c0c0de",
+    "creationDate": "2026-12-06T00:03:56.267Z",
+    "game": "Pyotr Ilyich Tchaikovsky",
+    "song": "The Nutcracker, Overture (Cut-Ending)",
+    "composers": [
+      "Pyotr Ilyich Tchaikovsky"
+    ],
+    "converters": [
+      "Ainurmusician64"
+    ],
+    "notes": "Cuts the ending short before looping to the beginning",
+    "lufs": "-24.84",
+    "file": "Pyotr Ilyich Tchaikovsky/The Nutcracker, Overture (Cut-Ending).mmrs",
+    "type": "bgm",
+    "categories": [
+      "0",
+      "1",
+      "2"
+    ],
+    "usesCustomBank": true,
+    "preview": "Pyotr Ilyich Tchaikovsky/The Nutcracker, Overture (Cut-Ending).mp3",
+    "lastUpdateDate": "2026-12-07T03:34:22.268Z"
   },
   "__SENTINEL__: ONLY ADD ENTRIES ABOVE THIS LINE TO PREVENT MERGE CONFLICTS. Oh also, don't delete it please thank you <3"
 ]
