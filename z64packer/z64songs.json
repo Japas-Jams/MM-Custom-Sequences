@@ -104768,8 +104768,8 @@
   {
     "uuid": "dfb895ca-00ce-4a79-847f-2c8c9e0cab34",
     "creationDate": "2026-12-06T00:00:32.520Z",
-    "game": "The Nutcracker",
-    "song": "Overture",
+    "game": "Pyotr Ilyich Tchaikovsky",
+    "song": "The Nutcracker, Overture",
     "composers": [
       "Pyotr Ilyich Tchaikovsky"
     ],
@@ -104777,7 +104777,7 @@
       "Ainurmusician64"
     ],
     "lufs": "-24.61",
-    "file": "The Nutcracker/Overture.mmrs",
+    "file": "Pyotr Ilyich Tchaikovsky/The Nutcracker, Overture.mmrs",
     "type": "bgm",
     "categories": [
       "0",
@@ -104785,7 +104785,8 @@
       "2"
     ],
     "usesCustomBank": true,
-    "preview": "The Nutcracker/Overture.mp3"
+    "preview": "Pyotr Ilyich Tchaikovsky/The Nutcracker, Overture.mp3",
+    "lastUpdateDate": "2026-12-07T03:33:33.576Z"
   },
   {
     "uuid": "7981e112-a50d-4e8b-9670-d66cd7c0c0de",
