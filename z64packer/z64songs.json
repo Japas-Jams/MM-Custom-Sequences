@@ -1,4 +1,4 @@
-[
+﻿[
   {
     "uuid": "8047b2be-5e50-4c31-bf2d-1adf09349e36",
     "creationDate": "2026-02-23T16:54:40.535Z",
@@ -104786,7 +104786,11 @@
     ],
     "usesCustomBank": true,
     "preview": "Pyotr Ilyich Tchaikovsky/The Nutcracker, Overture.mp3",
-    "lastUpdateDate": "2026-12-07T03:33:33.576Z"
+    "lastUpdateDate": "2026-12-07T03:33:33.576Z",
+    "usesCustomSamples": false,
+    "usesFormmask": false,
+    "isCrossGame": false,
+    "hash": "2c51afc3b240d7d44a8915b449b085f9"
   },
   {
     "uuid": "7981e112-a50d-4e8b-9670-d66cd7c0c0de",
@@ -104810,7 +104814,11 @@
     ],
     "usesCustomBank": true,
     "preview": "Pyotr Ilyich Tchaikovsky/The Nutcracker, Overture (Cut-Ending).mp3",
-    "lastUpdateDate": "2026-12-07T03:34:22.268Z"
+    "lastUpdateDate": "2026-12-07T03:34:22.268Z",
+    "usesCustomSamples": false,
+    "usesFormmask": false,
+    "isCrossGame": false,
+    "hash": "72233b5689a2c1e23a73e8da7e28ab10"
   },
   "__SENTINEL__: ONLY ADD ENTRIES ABOVE THIS LINE TO PREVENT MERGE CONFLICTS. Oh also, don't delete it please thank you <3"
 ]
