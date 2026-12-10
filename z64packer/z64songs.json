@@ -1,4 +1,4 @@
-[
+﻿[
   {
     "uuid": "8047b2be-5e50-4c31-bf2d-1adf09349e36",
     "creationDate": "2026-02-23T16:54:40.535Z",
@@ -104845,7 +104845,10 @@
     ],
     "usesCustomBank": true,
     "usesCustomSamples": true,
-    "preview": "https://youtu.be/8j6YZdb70yo"
+    "preview": "https://youtu.be/8j6YZdb70yo",
+    "usesFormmask": false,
+    "isCrossGame": false,
+    "hash": "bd3ec3f1d449eb55319fd2500b853766"
   },
   "__SENTINEL__: ONLY ADD ENTRIES ABOVE THIS LINE TO PREVENT MERGE CONFLICTS. Oh also, don't delete it please thank you <3"
 ]
