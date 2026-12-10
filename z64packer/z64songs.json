@@ -104747,25 +104747,6 @@
     "hash": "007a7c27bc7ceea5c860c3aed1baf6d6"
   },
   {
-    "uuid": "476e5551-268a-47c0-ac64-44935de942fb",
-    "creationDate": "2026-12-05T02:38:51.968Z",
-    "game": "Sonic & Knuckles",
-    "song": "Death Egg Zone",
-    "type": "bgm",
-    "categories": [
-      "0",
-      "2",
-      "3"
-    ],
-    "usesCustomBank": true,
-    "usesCustomSamples": false,
-    "usesFormmask": false,
-    "isCrossGame": false,
-    "file": "Sonic & Knuckles/Death Egg Zone.mmrs",
-    "preview": "",
-    "hash": "7d60755ce3c3225f13ba5ff1531ef99f"
-  },
-  {
     "uuid": "dfb895ca-00ce-4a79-847f-2c8c9e0cab34",
     "creationDate": "2026-12-06T00:00:32.520Z",
     "game": "Pyotr Ilyich Tchaikovsky",
@@ -104824,16 +104805,15 @@
     "uuid": "786c7fba-aeba-4df3-9740-4a8343ee93de",
     "creationDate": "2026-12-07T18:14:05.777Z",
     "game": "Pokémon Colosseum",
-    "song": "Mirror B",
+    "song": "Miror B. Theme (ft. Ganondorf)",
     "composers": [
       "Tsukasa Tawada"
     ],
     "converters": [
       "Zeraphyr"
     ],
-    "notes": "ft. Danondorf",
     "lufs": "-17.50",
-    "file": "Pokémon Colosseum/Mirror B.mmrs",
+    "file": "Pokémon Colosseum/Miror B. Theme (ft. Ganondorf).mmrs",
     "type": "bgm",
     "categories": [
       "0",
