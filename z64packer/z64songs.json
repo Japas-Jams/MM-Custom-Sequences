@@ -1,4 +1,4 @@
-﻿[
+[
   {
     "uuid": "8047b2be-5e50-4c31-bf2d-1adf09349e36",
     "creationDate": "2026-02-23T16:54:40.535Z",
@@ -104829,6 +104829,30 @@
     "usesFormmask": false,
     "isCrossGame": false,
     "hash": "bd3ec3f1d449eb55319fd2500b853766"
+  },
+  {
+    "uuid": "e964b519-8c06-4333-8c34-6191ede7b87f",
+    "creationDate": "2026-12-16T19:54:43.950Z",
+    "game": "Xenoblade Chronicles 3",
+    "song": "Words That Never Reached You",
+    "composers": [
+      "Kenji Hiramatsu"
+    ],
+    "converters": [
+      "Zeraphyr"
+    ],
+    "lufs": "-17.3",
+    "file": "Xenoblade Chronicles 3/Words That Never Reached You.mmrs",
+    "type": "bgm",
+    "categories": [
+      "0",
+      "1",
+      "2",
+      "157"
+    ],
+    "usesCustomBank": true,
+    "usesCustomSamples": true,
+    "preview": "https://youtu.be/dAKaMV5e7Bo"
   },
   "__SENTINEL__: ONLY ADD ENTRIES ABOVE THIS LINE TO PREVENT MERGE CONFLICTS. Oh also, don't delete it please thank you <3"
 ]
