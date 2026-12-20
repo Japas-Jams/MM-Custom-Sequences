@@ -104881,5 +104881,27 @@
     "usesCustomBank": true,
     "preview": "Super Mario Odyssey/Shiveria Town.mp3"
   },
+  {
+    "uuid": "7a8105d2-e58d-4e86-845e-d8ae2ab82798",
+    "creationDate": "2026-12-20T19:49:39.308Z",
+    "game": "Pokémon Diamond, Pearl & Platinum",
+    "song": "Route 216",
+    "composers": [
+      "Go Ichinose"
+    ],
+    "converters": [
+      "Seba 20 90"
+    ],
+    "lufs": "-16.84",
+    "file": "Pokémon Diamond, Pearl & Platinum/Route 216.mmrs",
+    "type": "bgm",
+    "categories": [
+      "0",
+      "1",
+      "6"
+    ],
+    "usesCustomBank": true,
+    "preview": "Pokémon Diamond, Pearl & Platinum/Route 216.mp3"
+  },
   "__SENTINEL__: ONLY ADD ENTRIES ABOVE THIS LINE TO PREVENT MERGE CONFLICTS. Oh also, don't delete it please thank you <3"
 ]
