@@ -1,4 +1,4 @@
-[
+﻿[
   {
     "uuid": "8047b2be-5e50-4c31-bf2d-1adf09349e36",
     "creationDate": "2026-02-23T16:54:40.535Z",
@@ -104879,7 +104879,11 @@
       "6"
     ],
     "usesCustomBank": true,
-    "preview": "Super Mario Odyssey/Shiveria Town.mp3"
+    "preview": "Super Mario Odyssey/Shiveria Town.mp3",
+    "usesCustomSamples": false,
+    "usesFormmask": false,
+    "isCrossGame": false,
+    "hash": "6a6a913559afd3c038c7747bb2e8dbd2"
   },
   {
     "uuid": "7a8105d2-e58d-4e86-845e-d8ae2ab82798",
@@ -104901,7 +104905,11 @@
       "6"
     ],
     "usesCustomBank": true,
-    "preview": "Pokémon Diamond, Pearl & Platinum/Route 216.mp3"
+    "preview": "Pokémon Diamond, Pearl & Platinum/Route 216.mp3",
+    "usesCustomSamples": false,
+    "usesFormmask": false,
+    "isCrossGame": false,
+    "hash": "70455ed670dfee9b4990a4a9768835a0"
   },
   "__SENTINEL__: ONLY ADD ENTRIES ABOVE THIS LINE TO PREVENT MERGE CONFLICTS. Oh also, don't delete it please thank you <3"
 ]
