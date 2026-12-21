@@ -104932,5 +104932,27 @@
     ],
     "preview": "Kirby's Epic Yarn/Cozy Cabin.mp3"
   },
+  {
+    "uuid": "ec99683d-c422-4dc8-8aba-f3d660ad15e4",
+    "creationDate": "2026-12-21T14:53:44.029Z",
+    "game": "Super Mario 3D World + Bowser's Fury",
+    "song": "Crisp Climb Castle",
+    "composers": [
+      "Daisuke Matsuoka"
+    ],
+    "converters": [
+      "Seba 20 90"
+    ],
+    "lufs": "-20.56",
+    "file": "Super Mario 3D World + Bowser's Fury/Crisp Climb Castle.mmrs",
+    "type": "bgm",
+    "categories": [
+      "2",
+      "3",
+      "6"
+    ],
+    "usesCustomBank": true,
+    "preview": "Super Mario 3D World + Bowser's Fury/Crisp Climb Castle.mp3"
+  },
   "__SENTINEL__: ONLY ADD ENTRIES ABOVE THIS LINE TO PREVENT MERGE CONFLICTS. Oh also, don't delete it please thank you <3"
 ]
