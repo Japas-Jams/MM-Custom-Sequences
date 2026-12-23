@@ -104933,5 +104933,27 @@
     "usesCustomBank": true,
     "preview": "Pyotr Ilyich Tchaikovsky/The Nutcracker, March of the Toy Soldiers.mp3"
   },
+  {
+    "uuid": "f604282e-0247-4b85-b60f-557690702604",
+    "creationDate": "2026-12-23T02:49:19.059Z",
+    "game": "Pyotr Ilyich Tchaikovsky",
+    "song": "The Nutcracker, March of the Toy Soldiers (Abbreviated Loop)",
+    "composers": [
+      "Pyotr Ilyich Tchaikovsky"
+    ],
+    "converters": [
+      "Ainurmusician64"
+    ],
+    "notes": "Changes the ending slightly to loop back to the first brass soli",
+    "lufs": "-24.75",
+    "file": "Pyotr Ilyich Tchaikovsky/The Nutcracker, March of the Toy Soldiers (Abbreviated Loop).mmrs",
+    "type": "bgm",
+    "categories": [
+      "1",
+      "6"
+    ],
+    "usesCustomBank": true,
+    "preview": "Pyotr Ilyich Tchaikovsky/The Nutcracker, March of the Toy Soldiers (Abbreviated Loop).mp3"
+  },
   "__SENTINEL__: ONLY ADD ENTRIES ABOVE THIS LINE TO PREVENT MERGE CONFLICTS. Oh also, don't delete it please thank you <3"
 ]
