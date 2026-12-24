@@ -1,4 +1,4 @@
-[
+﻿[
   {
     "uuid": "8047b2be-5e50-4c31-bf2d-1adf09349e36",
     "creationDate": "2026-02-23T16:54:40.535Z",
@@ -104931,7 +104931,11 @@
       "6"
     ],
     "usesCustomBank": true,
-    "preview": "Pyotr Ilyich Tchaikovsky/The Nutcracker, March of the Toy Soldiers.mp3"
+    "preview": "Pyotr Ilyich Tchaikovsky/The Nutcracker, March of the Toy Soldiers.mp3",
+    "usesCustomSamples": false,
+    "usesFormmask": false,
+    "isCrossGame": false,
+    "hash": "c70a6c6d28d3dab5b5176c568ccd2c3e"
   },
   {
     "uuid": "f604282e-0247-4b85-b60f-557690702604",
@@ -104953,7 +104957,11 @@
       "6"
     ],
     "usesCustomBank": true,
-    "preview": "Pyotr Ilyich Tchaikovsky/The Nutcracker, March of the Toy Soldiers (Abbreviated Loop).mp3"
+    "preview": "Pyotr Ilyich Tchaikovsky/The Nutcracker, March of the Toy Soldiers (Abbreviated Loop).mp3",
+    "usesCustomSamples": false,
+    "usesFormmask": false,
+    "isCrossGame": false,
+    "hash": "296af1e6d9010b57c2e1d355dc1e0b19"
   },
   "__SENTINEL__: ONLY ADD ENTRIES ABOVE THIS LINE TO PREVENT MERGE CONFLICTS. Oh also, don't delete it please thank you <3"
 ]
