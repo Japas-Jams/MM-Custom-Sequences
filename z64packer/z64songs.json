@@ -1,4 +1,4 @@
-﻿[
+[
   {
     "uuid": "8047b2be-5e50-4c31-bf2d-1adf09349e36",
     "creationDate": "2026-02-23T16:54:40.535Z",
@@ -104910,6 +104910,50 @@
     "usesFormmask": false,
     "isCrossGame": false,
     "hash": "70455ed670dfee9b4990a4a9768835a0"
+  },
+  {
+    "uuid": "dc09c5be-41c9-40ba-8c49-06c368d22328",
+    "creationDate": "2026-12-23T02:42:00.240Z",
+    "game": "Pyotr Ilyich Tchaikovsky",
+    "song": "The Nutcracker, March of the Toy Soldiers",
+    "composers": [
+      "Pyotr Ilyich Tchaikovsky"
+    ],
+    "converters": [
+      "Ainurmusician64"
+    ],
+    "notes": "Loops from the ending back to the start",
+    "lufs": "-24.71",
+    "file": "Pyotr Ilyich Tchaikovsky/The Nutcracker, March of the Toy Soldiers.mmrs",
+    "type": "bgm",
+    "categories": [
+      "1",
+      "6"
+    ],
+    "usesCustomBank": true,
+    "preview": "Pyotr Ilyich Tchaikovsky/The Nutcracker, March of the Toy Soldiers.mp3"
+  },
+  {
+    "uuid": "f604282e-0247-4b85-b60f-557690702604",
+    "creationDate": "2026-12-23T02:49:19.059Z",
+    "game": "Pyotr Ilyich Tchaikovsky",
+    "song": "The Nutcracker, March of the Toy Soldiers (Abbreviated Loop)",
+    "composers": [
+      "Pyotr Ilyich Tchaikovsky"
+    ],
+    "converters": [
+      "Ainurmusician64"
+    ],
+    "notes": "Changes the ending slightly to loop back to the first brass soli",
+    "lufs": "-24.75",
+    "file": "Pyotr Ilyich Tchaikovsky/The Nutcracker, March of the Toy Soldiers (Abbreviated Loop).mmrs",
+    "type": "bgm",
+    "categories": [
+      "1",
+      "6"
+    ],
+    "usesCustomBank": true,
+    "preview": "Pyotr Ilyich Tchaikovsky/The Nutcracker, March of the Toy Soldiers (Abbreviated Loop).mp3"
   },
   "__SENTINEL__: ONLY ADD ENTRIES ABOVE THIS LINE TO PREVENT MERGE CONFLICTS. Oh also, don't delete it please thank you <3"
 ]
